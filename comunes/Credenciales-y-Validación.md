@@ -16,7 +16,7 @@ Esta comprobación se realiza verificando en DEXEL que en el procedimiento exist
 En cualquier caso se verifica que la aplicación está autorizada a dicho departamento tramitador.
 Las autorizaciones la concede el gestor responsable del procedimiento en DEXEL o los redactores autorizados.
 
-En las credenciales se incluye el parámetro opcional **idTransacción**. Sirve para identificar una traza de la operación realizada. [Su uso se describe aquí ](/índices/trazabilidad)
+En las credenciales se incluye el parámetro opcional **idTransacción**. Sirve para identificar una traza de la operación realizada. [Su uso se describe aquí ](trazabilidad)
 
 ## Validaciones de los parámetros  ##
 
@@ -35,7 +35,7 @@ Hay una serie de documentos especiales que se pueden utilizar sin que estén pre
 *  Otros predefinidos que puede ser dados de alta por cualquier aplicación (están todos en la tabla ADAN.DEL_CLASE_DOCUMENTO_PARAMS). Se indicará su uso cuando sea necesario en la descripción de los servicios correspondientes.
 
 
-Los datos asociados a cada procedimiento se pueden revisar accediendo a **DEXEL** (en modo consulta solo se requiere certificado electrónico). También se pueden consultar desde un índice elastic,  lo que puede ser útil para las aplicaciones. [Aquí se indican algunos detalles](/índices/Dexel).
+Los datos asociados a cada procedimiento se pueden revisar accediendo a **DEXEL** (en modo consulta solo se requiere certificado electrónico). También se pueden consultar desde un índice elastic,  lo que puede ser útil para las aplicaciones. [Aquí se indican algunos detalles](Dexel).
 
 
 b) *Expediente*
