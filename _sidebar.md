@@ -7,67 +7,67 @@
 
 **Bandeja de eventos**  
 
-[bandejaConsultaEventos](operaciones/bandeja/bandejaConsultaEventos)   
-[bandejaCambiaEstadoEvento](operaciones/bandeja/bandejaCambiaEstadoEvento)  
-[entregaDocumentosPresentados](operaciones/bandeja/entregaDocumentosPresentados)  
-[bandejaAltaEvento](operaciones/bandeja/bandejaAltaEvento)   
-[bandejaModificaEvento](operaciones/bandeja/bandejaModificaEvento)   
+[bandejaConsultaEventos](bandejaConsultaEventos)   
+[bandejaCambiaEstadoEvento](bandejaCambiaEstadoEvento)  
+[entregaDocumentosPresentados](entregaDocumentosPresentados)  
+[bandejaAltaEvento](bandejaAltaEvento)   
+[bandejaModificaEvento](bandejaModificaEvento)   
 
 **Documentos**   
 
 *Operaciones de alta*   
-[altaDocumentoPresentador](operaciones/altaDocumentoPresentador)   
-[altaDocumentoOtros](operaciones/altaDocumentoOtros)  
-[altaDocumentoOriginal](operaciones/altaDocumentoOriginal)   
-[altaDocumentoDigitalizado](operaciones/altaDocumentoDigitalizado)    
-[altaCopiaAutentica](operaciones/altaCopiaAutentica)   
+[altaDocumentoPresentador](altaDocumentoPresentador)   
+[altaDocumentoOtros](altaDocumentoOtros)  
+[altaDocumentoOriginal](altaDocumentoOriginal)   
+[altaDocumentoDigitalizado](altaDocumentoDigitalizado)    
+[altaCopiaAutentica](altaCopiaAutentica)   
 
 *Operaciones de consulta*    
-[consultaDocumentos](operaciones/consultaDocumentos)   
-[obtenDocumento](operaciones/obtenDocumento)   
-[visualizaDocumento](operaciones/visualizaDocumento)    
-[obtenCopiaAutentica](operaciones/obtenCopiaAutentica)    
-[obtenCopiaPapel](operaciones/obtenCopiaPapel)    
+[consultaDocumentos](consultaDocumentos)   
+[obtenDocumento](obtenDocumento)   
+[visualizaDocumento](visualizaDocumento)    
+[obtenCopiaAutentica](obtenCopiaAutentica)    
+[obtenCopiaPapel](obtenCopiaPapel)    
  
 *Operación de comunicación interior*     
-[envioComunicacionInterior](operaciones/envioComunicacionInterior)
+[envioComunicacionInterior](envioComunicacionInterior)
 
 *Operaciones de alta con portafirmas*    
-[firmaDocumentos](operaciones/firmaDocumentos)   
-[firmaIncorporaAExpediente](operaciones/firmaIncorporaAExpediente)   
+[firmaDocumentos](firmaDocumentos)   
+[firmaIncorporaAExpediente](firmaIncorporaAExpediente)   
 
 *Operaciones de alta de documentos mediante  interoperabilidad*    
-[solicitaCertificado](operaciones/solicitaCertificado)   
+[solicitaCertificado](solicitaCertificado)   
    
 
 **Operaciones con expedientes** 
 
 *Alta de expedientes*    
-[generaExpedienteSolicitud](operaciones/expediente/generaExpedienteSolicitud)   
-[altaExpediente](operaciones/expediente/altaExpediente)   
+[generaExpedienteSolicitud](generaExpedienteSolicitud)   
+[altaExpediente](altaExpediente)   
 
 *Modificación de expedientes*    
-[crearCarpeta](operaciones/expediente/crearCarpeta)   
-[modificaExpediente](operaciones/expediente/modificaExpediente)   
-[vinculaDocumentoEnExpediente](xPendientes/vinculaDocumentoEnExpediente)    
+[crearCarpeta](crearCarpeta)   
+[modificaExpediente](modificaExpediente)   
+[vinculaDocumentoEnExpediente](vinculaDocumentoEnExpediente)    
 
 *Consulta de expedientes*    
-[consultaExpedientes](operaciones/expediente/consultaExpedientes)  
-[obtenExpediente](operaciones/expediente/obtenExpediente)   
+[consultaExpedientes](consultaExpedientes)  
+[obtenExpediente](obtenExpediente)   
 
 **Cuestiones generales**   
 
-[Tipos de Eventos](comunes/Eventos)   
-[Credenciales y Validación](comunes/Credenciales y Validación)  
-[Formatos y tamaños de documentos](comunes/Formatos y tamaños de documentos admitidos)  
-[Errores](comunes/Errores)   
+[Tipos de Eventos](Eventos)   
+[Credenciales y Validación](Credenciales y Validación)  
+[Formatos y tamaños de documentos](Formatos y tamaños de documentos admitidos)  
+[Errores](Errores)   
 [Documentos con instancias múltiples](Documentos con instancias múltiples)
 
 **Consultas con Elastic**   
 
-[Datos Comunes](índices/Datos Comunes)
-[Dexel](índices/Dexel)   
-[Trazabilidad](índices/Trazabilidad)   
+[Datos Comunes](Datos Comunes)
+[Dexel](Dexel)   
+[Trazabilidad](Trazabilidad)   
    
 
 **Otras**   

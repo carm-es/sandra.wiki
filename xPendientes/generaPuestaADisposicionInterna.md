@@ -1,4 +1,4 @@
-Se plantea un servicio interno de puesta a disposición utilizando nuestro propio INSIDE (https://inside.carm.es/ ) y con la misma filosofía que el del estado. ver [`generaPuestaDisposiciónNube`](xPendientes/generaPuestaDisposiciónNube)
+Se plantea un servicio interno de puesta a disposición utilizando nuestro propio INSIDE (https://inside.carm.es/ ) y con la misma filosofía que el del estado. ver [`generaPuestaDisposiciónNube`](generaPuestaDisposiciónNube)
 
 
 Cuando un departamento de la CARM quiera poner a disposición de otro un expediente, se le envían las credenciales. 

@@ -36,5 +36,5 @@ El evento que se genera tiene los siguientes valores:
 
 ### En caso de error
 
- **NO se crea evento** y devuelve un **mensaje SOAP Fault**, que debe trasladar, en la descripción del mismo, información significativa del error que devuelve la plataforma a Sandra. En todo caso se devolverá alguno de los errores indicados **[aquí](comunes/Errores)**
+ **NO se crea evento** y devuelve un **mensaje SOAP Fault**, que debe trasladar, en la descripción del mismo, información significativa del error que devuelve la plataforma a Sandra. En todo caso se devolverá alguno de los errores indicados **[aquí](Errores)**
 

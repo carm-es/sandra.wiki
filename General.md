@@ -38,7 +38,7 @@ Se comprobará que la “clase de documento” ha sido previamente definida por 
 
 > La excepción son los documentos que se reciben de otras administraciones u otros departamentos (que también se incorporan al expediente). El gestor no se tiene control ni puede limitar los documentos que le envían desde otras administraciones u otros departamento internos. En este caso, el único requisito es que el documento ENI correctamente formado y contenga los metadatos necesarios. Es responsabilidad del emisor haber clasificado correctamente el documento comunicado. 
 
-Las clases de documento de un procedimiento en concreto se pueden obtener de  DEXEL y se puede consultar en la propia aplicación, o si se desea, se puede obtener desde la aplicación a través de a los servicios REST de Elastic ( [ver datos comunes DEXEL](índices/Dexel)).
+Las clases de documento de un procedimiento en concreto se pueden obtener de  DEXEL y se puede consultar en la propia aplicación, o si se desea, se puede obtener desde la aplicación a través de a los servicios REST de Elastic ( [ver datos comunes DEXEL](Dexel)).
 
 EN esta guía se ha agrupado la información sobre los servicios web de SANDRA en los siguientes 3 grupos:
 
@@ -46,13 +46,13 @@ EN esta guía se ha agrupado la información sobre los servicios web de SANDRA e
 
 Tanto las solicitudes como los trámites presentados en el registro o en la sede, generan eventos en la bandeja de entrada. Además de los eventos de entrada existen otros que se producen durante la tramitación interna de los expedientes.
 
-[Aquí](comunes/Eventos)  puedes encontrar una descripción completa de los eventos, sus estados y fases.
+[Aquí](Eventos)  puedes encontrar una descripción completa de los eventos, sus estados y fases.
 
-Los eventos pueden ser consultados por todas las aplicaciones sectoriales para lo que contaran con el  servicio [bandejaConsultaEventos](operaciones/bandeja/bandejaConsultaEventos). 
+Los eventos pueden ser consultados por todas las aplicaciones sectoriales para lo que contaran con el  servicio [bandejaConsultaEventos](bandejaConsultaEventos). 
 
 > MUY IMPORTANTE: Para optimizar el rendimiento de la bandeja de eventos, las aplicaciones sectoriales solo deben utilizar este servicio para descargar los eventos nuevos en sus propios sistemas. 
 
-Los eventos descargados serán marcados con el servicio [bandejaCambiaEstadoEvento](operaciones/bandeja/bandejaCambiaEstadoEvento) con el que además podran rechazar o reasignar un evento incorrecto.
+Los eventos descargados serán marcados con el servicio [bandejaCambiaEstadoEvento](bandejaCambiaEstadoEvento) con el que además podran rechazar o reasignar un evento incorrecto.
 
 Además, existen otras operaciones asociadas a la bandeja de eventos (por ejemplo, un alta de evento) que solo pueden ser invocadas por las aplicaciones EA.
 
@@ -85,11 +85,11 @@ En este apartado de la guía se describirán otras cuestiones generales al uso d
 
 ### Cuestiones generales
 
-Se proporciona información relativa a las operaciones como son los [tipos de Eventos](comunes/Eventos), [credenciales y validación](comunes/Credenciales y Validación), [formatos y tamaños de documentos](comunes/Formatos y tamaños de documentos admitidos)  y  [errores](comunes/Errores)   
+Se proporciona información relativa a las operaciones como son los [tipos de Eventos](Eventos), [credenciales y validación](Credenciales y Validación), [formatos y tamaños de documentos](Formatos y tamaños de documentos admitidos)  y  [errores](Errores)   
 
 ### Consulta de datos con Elastic
 
-Se proporciona información sobre los **Índices Elastic Comunes**  que pueden ser necesarios para el uso de los servicios. Esta informacion es referida a  la consulta de  [datos Comunes](índices/Datos Comunes), [Dexel](índices/Dexel) y [Trazabilidad](índices/Trazabilidad)   
+Se proporciona información sobre los **Índices Elastic Comunes**  que pueden ser necesarios para el uso de los servicios. Esta informacion es referida a  la consulta de  [datos Comunes](Datos Comunes), [Dexel](Dexel) y [Trazabilidad](Trazabilidad)   
 
 ### Operaciones Pendientes
 En este apartado se describen los servicios pendientes y que no dependen de servicios externos, por lo que se pueden desarrollar en cuanto se aprueben los procedimientos asociados.

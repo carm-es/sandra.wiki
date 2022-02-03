@@ -37,7 +37,7 @@ Su clase de documento es  **CDAxxx** (donde DAxxx es la clase del documento prin
 
 La comunicación se realiza con el método `envioComunicacionInterior`. 
 
-Las credenciales (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento**, **departamentoTramitador** y **referenciaExpediente** son validados como se indica **[aquí](comunes/Credenciales%20y%20Validaci%C3%B3n)**
+Las credenciales (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento**, **departamentoTramitador** y **referenciaExpediente** son validados como se indica **[aquí](Credenciales%20y%20Validaci%C3%B3n)**
 
 También se comprueba que existen los documentos principales (**referenciaDocumento**) y anexos (**referenciaAnexos**) en el expediente (**referenciaExpediente**). 
 

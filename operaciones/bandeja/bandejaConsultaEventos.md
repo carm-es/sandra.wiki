@@ -4,7 +4,7 @@
 Los eventos son hechos asociados a la tramitación electrónica que ocurren en el ámbito de la CARM. Aunque estos eventos se puedan generar en distintos servicios o en distintas administraciones, se almacenan centralizadamente y su consulta se puede realizar con la operación bandejaConsultaEventos. 
 
 **MUY IMPORTANTE**: Para optimizar el rendimiento de la bandeja de eventos, las aplicaciones sectoriales solo deben utilizar este servicio para descargar los eventos nuevos en sus propios sistemas y no para consultar directamente desde sus propias bandejas.
-Los eventos descargados deben ser modificados con la operación [bandejaCambiaEstadoEvento](operaciones/bandeja/bandejaCambiaEstadoEvento) para cambiar el estado del evento a decargado(true). 
+Los eventos descargados deben ser modificados con la operación [bandejaCambiaEstadoEvento](bandejaCambiaEstadoEvento) para cambiar el estado del evento a decargado(true). 
 Este cambio tiene el mismo efecto que si se cambia el estado del evento a **02-LEIDO**.
 
 Si un evento descargado (true) es modificado en SANDRA, se le actualizará el campo descargado a false, con lo que la aplicación sectorial podrá volver a descargarlo.

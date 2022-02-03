@@ -31,7 +31,7 @@ En las páginas siguientes se muestra el documento almacenado en SANDRA encabeza
 
 Este documento NO es una copia autentica, aunque en algunos casos la puede incluir (en formatos de firma PAdES). En el caso de que incluya la copia autentica, junto con los firmantes del documento que aparecen en la primera página aparecerá el CSV de la copia.
 
-En cualquier caso, si se requiera comunicar o notificar en papel, existirá un método de SANDRA (obtenCopiaAutentica) para recuperar las copias auténticas de los documentos originales generados por la administración que se describe [aquí](operaciones/obtenCopiaAutentica).   
+En cualquier caso, si se requiera comunicar o notificar en papel, existirá un método de SANDRA (obtenCopiaAutentica) para recuperar las copias auténticas de los documentos originales generados por la administración que se describe [aquí](obtenCopiaAutentica).   
 
 
 ## Parámetros de invocación

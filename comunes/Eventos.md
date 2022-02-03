@@ -86,7 +86,7 @@ Independientemente del tipo de evento, los eventos pueden encontrarse en distint
 * 03-ERROR DE ASIGNACION: Indica que hay un error de asignación al procedimiento/departamento tramitador. No se ha realizado aún la reasignación.
 * 04-REASIGNADO: Ya se ha reasignado el evento a otro procedimiento/departamento tramitador.
 
-> El estado 00-SIN EFECTO, solo es originado por PRESENTADOR. Ocurre cuando una presentación ha quedado a medias por algún problema o fallo en alguno de los servicios necesarios (registro, pasarela pagos,..) que ha impedido su presentación final. Los eventos con este estado no son visibles en la bandeja. Únicamente accede a ellos el PRESENTADOR, para recuperar los datos de una presentación que ha quedado a medias. Si la presentación se completa se modificará el evento con el estado  01-PENDIENTE DE LEER, haciéndolo visible en la Bandeja. Mas información en [entregaDocumentosPresentados](operaciones/bandeja/entregaDocumentosPresentados) 
+> El estado 00-SIN EFECTO, solo es originado por PRESENTADOR. Ocurre cuando una presentación ha quedado a medias por algún problema o fallo en alguno de los servicios necesarios (registro, pasarela pagos,..) que ha impedido su presentación final. Los eventos con este estado no son visibles en la bandeja. Únicamente accede a ellos el PRESENTADOR, para recuperar los datos de una presentación que ha quedado a medias. Si la presentación se completa se modificará el evento con el estado  01-PENDIENTE DE LEER, haciéndolo visible en la Bandeja. Mas información en [entregaDocumentosPresentados](entregaDocumentosPresentados) 
 
 El estado de los eventos se puede cambiar con el servicio `bandejaCambiaEstadoEvento`. Con este servicio se puede realizar también la reasignación a otro procedimiento.
 
@@ -133,7 +133,7 @@ Cuando la solicitud no se ha completado pero se ha realizado algún pago se mues
 * 15-PAGADO PARCIALMENTE
 * 17-PAGADO
 
->  Mas información en [entregaDocumentosPresentados](operaciones/bandeja/entregaDocumentosPresentados)
+>  Mas información en [entregaDocumentosPresentados](entregaDocumentosPresentados)
 
 
 **Fases** asociadas a los eventos de **Firma**
@@ -229,7 +229,7 @@ Los cambios serían los siguientes:
 
 Se crearía también el evento 
 
-*  19 FIRMA SELLO, para registrar los documentos firmados con Sello que no se han incorporado al expediente. (ver [generaExpedienteSolicitud](operaciones/expediente/generaExpedienteSolicitud)
+*  19 FIRMA SELLO, para registrar los documentos firmados con Sello que no se han incorporado al expediente. (ver [generaExpedienteSolicitud](generaExpedienteSolicitud)
 
 El resto de los códigos no cambia. La sincronización de estos cambios por todas las aplicaciones es importante.
 

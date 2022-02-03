@@ -32,7 +32,7 @@ Devuelve el ID del documento ENI dado de altqa
 
 ### En caso de error
 
-En caso de error devuelve alguno de los errores indicados **[aquí](comunes/Errores)**
+En caso de error devuelve alguno de los errores indicados **[aquí](Errores)**
 Uno de los errores que puede darse es que el documento indicado no este firmado.
 
 

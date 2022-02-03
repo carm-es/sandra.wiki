@@ -35,6 +35,6 @@ También se ha adaptado `envioComunicacionInterior` para que genere copias con s
 
 La operación `bandejaCambiaEstadoEvento`, que se puede utilizar para reasignar un evento a otro procedimiento o departamento tramitador también se ha adaptado para que genere copias con sufijo si el procedimiento/departamento destino ya tiene dichos documentos.
 
-También se ha adaptado la implementación interna de `generaExpedienteSolicitud` para que permita incorporar documentos copia con sufijo al expediente. En la descripción de la operación se dan más detalles sobre las particularidades de las instancias múltiples. Puede consultarlas [AQUÍ](operaciones/expediente/generaExpedienteSolicitud).
+También se ha adaptado la implementación interna de `generaExpedienteSolicitud` para que permita incorporar documentos copia con sufijo al expediente. En la descripción de la operación se dan más detalles sobre las particularidades de las instancias múltiples. Puede consultarlas [AQUÍ](generaExpedienteSolicitud).
 
-La operación `vinculaDocumentoEnExpediente` permite incluir un documento en cualquier expediente de cualquier procedimiento al que esté autorizada la aplicación. La operación genera copia con sufijo si el documento ya existe en el procedimiento/departamento del expediente donde se quiere incluir. Puede consultar los detalles [AQUÍ](xPendientes/vinculaDocumentoEnExpediente)
+La operación `vinculaDocumentoEnExpediente` permite incluir un documento en cualquier expediente de cualquier procedimiento al que esté autorizada la aplicación. La operación genera copia con sufijo si el documento ya existe en el procedimiento/departamento del expediente donde se quiere incluir. Puede consultar los detalles [AQUÍ](vinculaDocumentoEnExpediente)
