@@ -1,5 +1,8 @@
+<<<<<<< HEAD
 ## VERSIONES DESPLEGADAS
 
+=======
+>>>>>>> b48eb7e3ae71fac194ab2d3d9f861b7f63c0b868
 
 ## DOCUMENTACIÓN DE LOS SERVICIOS DE SANDRA
 
@@ -11,7 +14,11 @@
 
 *Aplicaciones sectoriales*
 * [bandejaConsultaEventos](bandejaConsultaEventos)   
+<<<<<<< HEAD
 * [bandejaCambiaEstadoEvento](bandejaCambiaEstadoEvento) 
+=======
+* [bandejaCambiaEstadoEvento](operaciones/bandeja/bandejaCambiaEstadoEvento) 
+>>>>>>> b48eb7e3ae71fac194ab2d3d9f861b7f63c0b868
  
 *Aplicaciones EA* 
 * [entregaDocumentosPresentados](entregaDocumentosPresentados)  
