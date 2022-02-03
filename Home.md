@@ -8,7 +8,7 @@
 ### Operaciones de bandeja de eventos  
 
 *Aplicaciones sectoriales*
-* [bandejaConsultaEventos](wiki/operaciones/bandeja/bandejaConsultaEventos)   
+* [bandejaConsultaEventos](../wiki/operaciones/bandeja/bandejaConsultaEventos)   
 * [bandejaCambiaEstadoEvento](operaciones/bandeja/bandejaCambiaEstadoEvento) 
  
 *Aplicaciones EA* 
