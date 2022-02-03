@@ -18,7 +18,7 @@ En la **referencia origen** del documento vinculado al expediente de destino, se
 
 ## Parámetros de invocación
 
-Las credenciales (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento** y **departamentoTramitador** son validados como se indica [**aquí**](/SIAC/PAECARM/sandra/-/wikis/comunes/Credenciales%20y%20Validaci%C3%B3n)
+Las credenciales (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento** y **departamentoTramitador** son validados como se indica [**aquí**](Credenciales%20y%20Validaci%C3%B3n)
 
 El parámetro **referenciaDocumento**, indica el documento origen, que debe pertenecer al procedimiento y departamento indicado anteriormente
 
