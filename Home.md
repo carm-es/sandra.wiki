@@ -2,7 +2,7 @@
 ## DOCUMENTACIÓN DE LOS SERVICIOS DE SANDRA
 
 ### Descripción general  
-*  [Visión General de esta guía](General) 
+*  [Visión General de esta guía](./wiki/General) 
 *  [FAQ](faq)
 
 ### Operaciones de bandeja de eventos  
