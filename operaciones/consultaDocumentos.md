@@ -12,7 +12,7 @@ Esta operación no devuelve documentos sino que devuelve un conjunto de **metada
 ## Parámetros de invocación
 
 
-Las credenciales (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento**, **departamentoTramitador** son validados como se indica **[aquí](/comunes/Credenciales y Validación)** . Excepto idTransaccion, estos campos son obligatorios en cualquier consulta.
+Las credenciales (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento**, **departamentoTramitador** son validados como se indica **[aquí](/Credenciales y Validación)** . Excepto idTransaccion, estos campos son obligatorios en cualquier consulta.
 
 Cualquiera de los parámetros siguientes o su combinación, puede servir para recuperar la información asociada a los documentos. Los parámetros de consulta son los siguientes:
 
@@ -49,6 +49,6 @@ Se indica que la operación se ha realizado con éxito y devuelve hasta 999 regi
 
 ### En caso de error
 
-En caso de error devuelve alguno de los errores indicados **[aquí](/comunes/Errores)**
+En caso de error devuelve alguno de los errores indicados **[aquí](/Errores)**
 
 

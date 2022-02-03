@@ -75,7 +75,7 @@ Debe quedar claro que un expediente en evento de tipo **12-CI-ENTRADA** es solo 
 
 ### Salida ###
 Se indica que la operación se ha realizado con éxito.
-En caso de error devuelve alguno de los errores indicados **[aquí](/comunes/Errores)**
+En caso de error devuelve alguno de los errores indicados **[aquí](/Errores)**
 
 * La operación ya devuelve el nº de evento cuando la comunicación termina correctamente. Esto permite que las aplicaciones puedan controlar las comunicaciones realizadas asociándolas a su gestión. Issue #86 
 

@@ -43,5 +43,5 @@ La fase del evento quedará con uno de los siguientes valores.
 
 
 
-[Aquí](/comunes/Eventos) puede encontrar más información sobre los estados de los eventos, sus estados y sus fases.
+[Aquí](/Eventos) puede encontrar más información sobre los estados de los eventos, sus estados y sus fases.
 [Aquí](https://gitlab.carm.es/SIAC/PAECARM/sandra/issues/40#actualizaci%C3%B3n-tabla-estados-y-fases-para-la-presentaci%C3%B3n-de-solicitudes-y-tr%C3%A1mites) se puede ver una tabla con el detalle estas fases.

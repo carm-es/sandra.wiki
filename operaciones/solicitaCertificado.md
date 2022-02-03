@@ -7,7 +7,7 @@ Esta operación se utiliza para solicitar certificados a través de la **platafo
 
 ## Parámetros de invocación
 
-Las credenciales (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento**, **departamentoTramitador**, **referenciaExpediente**, **carpeta** y **claseDocumento** son validados como se indica **[aquí](/comunes/Credenciales y Validación)**
+Las credenciales (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento**, **departamentoTramitador**, **referenciaExpediente**, **carpeta** y **claseDocumento** son validados como se indica **[aquí](/Credenciales y Validación)**
 
 El campo **peticionDeIntercambio** incluye el XML que contiene la petición a interoperabilidad y que se debe construir conforme a lo que se indique en la [plataforma de interoperabilidad](http://intranet.carm.es/web/pagina?IDCONTENIDO=30221&IDTIPO=100) 
 

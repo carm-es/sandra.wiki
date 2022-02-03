@@ -36,7 +36,7 @@ En cualquier caso, si se requiera comunicar o notificar en papel, existirá un m
 
 ## Parámetros de invocación
 
-Las credenciales (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento**, **departamentoTramitador**  son validados como se indica **[aquí](/comunes/Credenciales y Validación)**
+Las credenciales (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento**, **departamentoTramitador**  son validados como se indica **[aquí](/Credenciales y Validación)**
 
 Además, en `referenciaDocumento `hay que indicar la referencia ENI del documento del que se quiere obtener la visualización.
 
@@ -46,4 +46,4 @@ Devuelve la copia autentica del documento ENI en formato PDF
 
 ### En caso de error
 
-En caso de error devuelve alguno de los errores indicados **[aquí](/comunes/Errores)**
+En caso de error devuelve alguno de los errores indicados **[aquí](/Errores)**

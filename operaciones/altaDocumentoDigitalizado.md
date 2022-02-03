@@ -27,7 +27,7 @@ Este documento digitalizado es distinto del **justificante de presentación JDI*
 
 ## Parámetros de invocación
 
-Las credenciales (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento**, **departamentoTramitador** y **clase de documento** son validados como se indica **[aquí](/comunes/Credenciales y Validación)**  
+Las credenciales (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento**, **departamentoTramitador** y **clase de documento** son validados como se indica **[aquí](/Credenciales y Validación)**  
 
 En el parámetro **referenciaOrigen** se debe indicar una referencia única y propia de la aplicación que da alta y que permita agrupar todos documento que se estan dando de alta en la misma presentación (por ejemplo, la referencia de la solicitud).
 
@@ -50,7 +50,7 @@ Se indica que la operación se ha realizado con éxito. Devuelve la referencia d
 
 ### En caso de error ###
 
-En caso de error devuelve alguno de los errores indicados **[aquí](/comunes/Errores)**
+En caso de error devuelve alguno de los errores indicados **[aquí](/Errores)**
 
 # Uso por parte de la aplicaciones sectoriales.
 Las aplicaciones sectoriales pueden utilizar altaDocumentoDigitalizado y altaDocumentoOtros para incorporar documentos digitalizados a expedientes electrónicos.

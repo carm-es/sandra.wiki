@@ -33,7 +33,7 @@ Se indica que la operación se ha realizado con éxito.
 
 ### En caso de error
 
-En caso de error devuelve alguno de los errores indicados **[aquí](/comunes/Errores)**
+En caso de error devuelve alguno de los errores indicados **[aquí](/Errores)**
 
 
 ## Sobre el estado de los expedientes

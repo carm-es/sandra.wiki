@@ -12,7 +12,7 @@ Esta operación está reservada a las aplicaciones y operaciones EA (Registro Pr
 
 Permite dar de alta entradas en la bandeja de eventos a las aplicaciones EA que proporcionan operaciones de tramitación. El objeto de la bandeja de eventos es que las aplicaciones sectoriales tengan un único repositorio donde consultar todos los "eventos" que afectan a la tramitación de sus procedimientos.
 
-Los distintos tipos de eventos que existen en la Bandeja están descritos [aquí](/comunes/Eventos).
+Los distintos tipos de eventos que existen en la Bandeja están descritos [aquí](/Eventos).
 
 Al igual que en `bandejaModificaEvento`, si el evento incluye tasas, el estado y fase del evento se determina en función de las tasas y estado de los pagos. Para más detalle ver [bandejaModificaEvento](/operaciones/bandeja/bandejaModificaEvento)
 
@@ -22,7 +22,7 @@ Al igual que en `bandejaModificaEvento`, si el evento incluye tasas, el estado y
 
 Las credenciales (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento**, **departamentoTramitador** son validados para asegurar de que se tratan de aplicaciones EA. Estas tienen acceso a cualquier procedimiento y departamento tramitador.
 
-**evento**: Se indica alguno de los eventos admitidos según los definidos [aquí](/comunes/Eventos).\
+**evento**: Se indica alguno de los eventos admitidos según los definidos [aquí](/Eventos).\
 **claseDocumento**: Indica la clase de documento principal que incorpora el evento, debe indicarse siempre.
 
 > Por ejemplo, en un evento de solicitud telemática o presencial, el documento principal puede ser un DI005 que corresponde al documento firmado por el ciudadano.
@@ -71,4 +71,4 @@ El descargado se pone a false si es aplicación EA u ofimática la que hace el a
 
 ### En caso de error
 
-En caso de error devuelve alguno de los errores indicados [**aquí**](/comunes/Errores)
+En caso de error devuelve alguno de los errores indicados [**aquí**](/Errores)

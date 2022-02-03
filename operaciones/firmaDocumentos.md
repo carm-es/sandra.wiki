@@ -15,7 +15,7 @@ Los documentos son recuperados automáticamente por SANDRA desde el portafirmas 
 
 ![image](uploads/8e7385ee684a404c1b49c78861ea34bd/image.png)
 
-Las credenciales (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento**, **departamentoTramitador** y **clase de documento** son validados como se indica [**aquí**](/comunes/Credenciales%20y%20Validaci%C3%B3n)
+Las credenciales (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento**, **departamentoTramitador** y **clase de documento** son validados como se indica [**aquí**](/Credenciales%20y%20Validaci%C3%B3n)
 
 En este caso la referencia del expediente (parámetro **referenciaExpediente**) y la carpeta (parámetro **carpeta**) son opcionales. Si no se indica, los documentos quedan asociados al evento de la bandeja y deben ser incorporados por el gestor desde DELFOS o desde su propia aplicación (usando la operación `generaExpedienteSolicitud`).
 
@@ -62,7 +62,7 @@ La operación devuelve los siguientes valores:\*\*
 * **IdSolicitud**: la referencia de la solicitud realizada al portafirmas.
 * **IdDocumentos**: las referencias que el portafirmas ha dado a los documentos incluidos en la petición.
 
-En la bandeja de entrada se crea un evento del tipo 09-FIRMA en fase 03- FIRMA SOLICITADA. Indica que se ha iniciado la petición de firma. [ver eventos](/comunes/eventos)
+En la bandeja de entrada se crea un evento del tipo 09-FIRMA en fase 03- FIRMA SOLICITADA. Indica que se ha iniciado la petición de firma. [ver eventos](/eventos)
 
 Cuando se concluye la firma (o el flujo de firma), la fase de este evento se modificara a
 
@@ -76,4 +76,4 @@ El campo referenciaOrigen asociado a este evento contendrá la referencia IdSoli
 
 ### En caso de error
 
-En caso de error devuelve alguno de los errores indicados [**aquí**](/comunes/Errores)
+En caso de error devuelve alguno de los errores indicados [**aquí**](/Errores)

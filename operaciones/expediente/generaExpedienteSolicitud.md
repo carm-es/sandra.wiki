@@ -54,7 +54,7 @@ Este método también servirá para incorporar los documentos de la solicitud a 
 
 ## Parámetros de invocación
 
-Las credenciales (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento** y **departamentoTramitador** son validados como se indica **[aquí](/comunes/Credenciales y Validación)**
+Las credenciales (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento** y **departamentoTramitador** son validados como se indica **[aquí](/Credenciales y Validación)**
 
 El parámetro **nombreNatural** sirve para indicar la denominación del expediente.
 

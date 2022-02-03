@@ -20,7 +20,7 @@ Lo habitual es su uso desde la aplicaciones sectoriales para la apertura de expe
 
 **Parámetros del Servicio**
 
-Las credenciales (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento** y **departamentoTramitador**  son validados como se indica **[aquí](/comunes/Credenciales y Validación)**
+Las credenciales (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento** y **departamentoTramitador**  son validados como se indica **[aquí](/Credenciales y Validación)**
 
 El parámetro **nombreNatural** sirve para indicar la denominación del expediente.
 
@@ -40,5 +40,5 @@ Se indica que la operación se ha realizado con éxito. Devuelve la referencia d
 
 ### En caso de error
 
-En caso de error devuelve alguno de los errores indicados **[aquí](/comunes/Errores)**
+En caso de error devuelve alguno de los errores indicados **[aquí](/Errores)**
 

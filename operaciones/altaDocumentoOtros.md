@@ -14,7 +14,7 @@ Su interfaz es similar al altaDocumentoOriginal salvo que no requiere CSV, aunqu
 
 ## Parámetros de invocación
 
-Las credenciales (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento**, **departamentoTramitador** y **clase de documento** son validados como se indica **[aquí](/comunes/Credenciales y Validación)**
+Las credenciales (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento**, **departamentoTramitador** y **clase de documento** son validados como se indica **[aquí](/Credenciales y Validación)**
 
 El parametro **sufijoNombreNatural** sirve para añadir un texto al *"nombre natural"* del documento. El nombre natural es un metadato obligatorio ENI, que se obtiene de la *clase de documento* definida en DEXEL.
 
@@ -39,7 +39,7 @@ Se indica que la operación se ha realizado con éxito y devuelve la referencia 
 
 ### En caso de error
 
-En caso de error devuelve alguno de los errores indicados **[aquí](/comunes/Errores)**
+En caso de error devuelve alguno de los errores indicados **[aquí](/Errores)**
 
 
 # Uso por parte de la aplicaciones sectoriales en procesos de digitalización

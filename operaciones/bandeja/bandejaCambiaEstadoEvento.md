@@ -19,7 +19,7 @@ También pueden cambiar el estado **descargado** para controlar que registros ha
 
 ## Parámetros de invocación
 
-Las credenciales (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento**, **departamentoTramitador**  son validados como se indica **[aquí](/comunes/Credenciales y Validación)**
+Las credenciales (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento**, **departamentoTramitador**  son validados como se indica **[aquí](/Credenciales y Validación)**
 
 **numeroEvento** es el número de evento a modicar.
 
@@ -45,4 +45,4 @@ Se indica que la operación se ha realizado con éxito.
 
 ### En caso de error
 
-En caso de error devuelve alguno de los errores indicados **[aquí](/comunes/Errores)**
+En caso de error devuelve alguno de los errores indicados **[aquí](/Errores)**

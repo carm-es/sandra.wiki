@@ -13,7 +13,7 @@ Esta operación no devuelve expedientes o documentos sino que devuelve un conjun
 
 ## Parámetros de invocación
 
-Las credenciales (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento**, **departamentoTramitador** son validados como se indica **[aquí](/comunes/Credenciales y Validación)** . Excepto idTransaccion, estos campos son obligatorios en cualquier consulta.
+Las credenciales (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento**, **departamentoTramitador** son validados como se indica **[aquí](/Credenciales y Validación)** . Excepto idTransaccion, estos campos son obligatorios en cualquier consulta.
 
 **referenciaExpediente**: indica la referencia ENI del expediente que se quiere consultar.   
 **estado**: E01 (abierto) o E02 (cerrado).    
@@ -67,6 +67,6 @@ El elemento indice contiene una secuencia de carpetas, documentos y firmas, que 
 
 ### En caso de error
 
-En caso de error devuelve alguno de los errores indicados **[aquí](/comunes/Errores)**
+En caso de error devuelve alguno de los errores indicados **[aquí](/Errores)**
 
 

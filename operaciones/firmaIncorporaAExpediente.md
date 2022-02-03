@@ -15,7 +15,7 @@ Para poder recuperar los documentos del portafirmas e incorpóralos al expedient
 
 ![image](uploads/cd3ac63f6adafe1307858687c655944d/image.png)
 
-Las credenciales (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento**, **departamentoTramitador** y **clase de documento** son validados como se indica **[aquí](/comunes/Credenciales y Validación)**
+Las credenciales (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento**, **departamentoTramitador** y **clase de documento** son validados como se indica **[aquí](/Credenciales y Validación)**
 
 En este caso la referencia del expediente es obligatoria y la carpeta (parámetro **carpeta**) opcional. Con esto parámetros se indica donde se almacena el expediente, que lógicamente debe pertenecer al procedimiento y departamento tramitador con el que se realiza la operación.
 

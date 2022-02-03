@@ -15,7 +15,7 @@ Los eventos disponibles se pueden [consultar en aquí](eventos)
 
 ## Invocación del servicio
 
-En cualquier consulta hay que indicar las credenciales  (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento**, **departamentoTramitador** que son validados como se indica **[aquí](/comunes/Credenciales y Validación)**.
+En cualquier consulta hay que indicar las credenciales  (**aplicacion**, **apikey** e **idTransacción**) y los parámetros **codigoProcedimiento**, **departamentoTramitador** que son validados como se indica **[aquí](/Credenciales y Validación)**.
 Excepto idTransaccion, estos campos son obligatorios en cualquier consulta.
 
 
@@ -42,10 +42,10 @@ En esta consulta simple únicamente devolverá los valores principales del event
 **CODIGO PROCEDIMIENTO**: Código de procedimiento GSE   
 **DEPARTAMENTO TRAMITADOR**: Código del departamento que gestiona el evento. Es la codificación de GESPER. Es importante para los procedimientos comunes pues permite que cada departamento gestione los expedientes propios.       
 **NUMERO EVENTO**: Código secuencial unico para todo SANDRA. Se proporciona automáticamente cuando se crea el evento.   
-**EVENTO**: tipo de evento. Los eventos disponibles se pueden [consultar en aquí](/comunes/eventos)    
+**EVENTO**: tipo de evento. Los eventos disponibles se pueden [consultar en aquí](/eventos)    
 **FECHA**: La fecha y hora en la que se graba el evento.    
-**FASE**: Son estados temporales por los que pasan los distintos tipos de evento. En general con los estados finales se indica que los documentos ya están en el expediente. Las fases de los eventos se pueden [consultar en aquí](/comunes/eventos)   
-**ESTADO**: Los estados de los eventos se pueden [consultar en aquí](/comunes/eventos)   
+**FASE**: Son estados temporales por los que pasan los distintos tipos de evento. En general con los estados finales se indica que los documentos ya están en el expediente. Las fases de los eventos se pueden [consultar en aquí](/eventos)   
+**ESTADO**: Los estados de los eventos se pueden [consultar en aquí](/eventos)   
 **CLASE_DOCUMENTO**: Se corresponde con el código del documento que sobre el que se informa. En el caso de una solicitud es el DI005, en el caso de la subsanación DI049 (viene en el XML de control).   
 **NOMBRE NATURAL**: Es la descripcion de la clase de documento.     
 **REFERENCIA ORIGEN**: Si el evento es del tipo 01-SOLICITUD este campo contiene Identificador único de 20 caracteres
@@ -53,7 +53,7 @@ alfanuméricos, generado por la aplicación sectorial. Según el tipo de evento 
 **NUMERO REGISTRO**: Si la operación se ha registrado de entrada, incluye el número de registro. En otras operaciones notificaciones o comunicaciones incluye la referencia de la aplicación que lo ha gestionado.   
 NIF_INTERESADOS: En la presentación puede haber más de un interesado. Esta es la relación de los NIFS que aparecen en la solicitud.    
 
-**FECHA EFECTOS**: (sandra-suite-v1.0.22 PRO 16/07/2020). Este valor se incorpora a la bandeja de eventos e indica la fecha y hora en la que produce efecto el acto administrativo asociado al evento. El campo FECHA solo recoge la fecha en la que se graba el evento [puede consultar ejemplos aquí](/comunes/eventos#fecha-de-efecto-de-los-eventos) 
+**FECHA EFECTOS**: (sandra-suite-v1.0.22 PRO 16/07/2020). Este valor se incorpora a la bandeja de eventos e indica la fecha y hora en la que produce efecto el acto administrativo asociado al evento. El campo FECHA solo recoge la fecha en la que se graba el evento [puede consultar ejemplos aquí](/eventos#fecha-de-efecto-de-los-eventos) 
 
 Ademas devolverá los siguientes campos:
 
@@ -136,4 +136,4 @@ Contiene el detalle del pago generado
 
 **En caso de error:**
 
- En caso de error devuelve alguno de los errores indicados **[aquí](/comunes/Errores)**
+ En caso de error devuelve alguno de los errores indicados **[aquí](/Errores)**
