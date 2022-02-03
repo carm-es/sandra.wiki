@@ -136,4 +136,4 @@ Contiene el detalle del pago generado
 
 **En caso de error:**
 
- En caso de error devuelve alguno de los errores indicados **[aquí](/Errores)**
+ En caso de error devuelve alguno de los errores indicados **[aquí](Errores)**

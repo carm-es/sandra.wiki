@@ -36,7 +36,7 @@ Se indica que la operación se ha realizado con éxito y devuelve la referencia 
 
 ### En caso de error
 
-En caso de error devuelve alguno de los errores indicados **[aquí](/Errores)**
+En caso de error devuelve alguno de los errores indicados **[aquí](Errores)**
 
 
 

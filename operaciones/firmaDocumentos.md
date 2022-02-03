@@ -76,4 +76,4 @@ El campo referenciaOrigen asociado a este evento contendrá la referencia IdSoli
 
 ### En caso de error
 
-En caso de error devuelve alguno de los errores indicados [**aquí**](/Errores)
+En caso de error devuelve alguno de los errores indicados [**aquí**](Errores)

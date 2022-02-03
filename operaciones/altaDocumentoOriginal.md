@@ -60,7 +60,7 @@ Devuelve la referencia del documento ENI (campo identificador) y opcionalmente e
 
 ### En caso de error
 
-En caso de error devuelve alguno de los errores indicados **[aquí](/Errores)**
+En caso de error devuelve alguno de los errores indicados **[aquí](Errores)**
 
 ## Uso desde el formulario específico
 

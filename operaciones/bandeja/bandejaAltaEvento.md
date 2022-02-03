@@ -71,4 +71,4 @@ El descargado se pone a false si es aplicación EA u ofimática la que hace el a
 
 ### En caso de error
 
-En caso de error devuelve alguno de los errores indicados [**aquí**](/Errores)
+En caso de error devuelve alguno de los errores indicados [**aquí**](Errores)

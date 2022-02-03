@@ -28,6 +28,6 @@ Se indica que la operación se ha realizado con éxito y devuelve el PDF con el 
 
 ### En caso de error
 
-En caso de error devuelve alguno de los errores indicados **[aquí](/Errores)**
+En caso de error devuelve alguno de los errores indicados **[aquí](Errores)**
 
 

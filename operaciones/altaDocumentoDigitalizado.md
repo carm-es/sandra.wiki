@@ -50,7 +50,7 @@ Se indica que la operación se ha realizado con éxito. Devuelve la referencia d
 
 ### En caso de error ###
 
-En caso de error devuelve alguno de los errores indicados **[aquí](/Errores)**
+En caso de error devuelve alguno de los errores indicados **[aquí](Errores)**
 
 # Uso por parte de la aplicaciones sectoriales.
 Las aplicaciones sectoriales pueden utilizar altaDocumentoDigitalizado y altaDocumentoOtros para incorporar documentos digitalizados a expedientes electrónicos.

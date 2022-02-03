@@ -49,6 +49,6 @@ Se indica que la operación se ha realizado con éxito y devuelve hasta 999 regi
 
 ### En caso de error
 
-En caso de error devuelve alguno de los errores indicados **[aquí](/Errores)**
+En caso de error devuelve alguno de los errores indicados **[aquí](Errores)**
 
 

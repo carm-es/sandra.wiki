@@ -41,5 +41,5 @@ Devuelve la copia autentica del documento ENI en formato PDF
 
 ### En caso de error
 
-En caso de error devuelve alguno de los errores indicados **[aquí](/Errores)**
+En caso de error devuelve alguno de los errores indicados **[aquí](Errores)**
 

@@ -68,7 +68,7 @@ Se indica que la operación se ha realizado con éxito. Si se crea un expediente
 
 ### En caso de error
 
-En caso de error devuelve alguno de los errores indicados **[aquí](/SIAC/PAECARM/sandra/-/wikis/comunes/Errores)**
+En caso de error devuelve alguno de los errores indicados **[aquí](/SIAC/PAECARM/sandra/-/wikis/comunesErrores)**
 
 
 ## Consideraciones sobre la duplicidad de documentos

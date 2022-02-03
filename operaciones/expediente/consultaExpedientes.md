@@ -67,6 +67,6 @@ El elemento indice contiene una secuencia de carpetas, documentos y firmas, que 
 
 ### En caso de error
 
-En caso de error devuelve alguno de los errores indicados **[aquí](/Errores)**
+En caso de error devuelve alguno de los errores indicados **[aquí](Errores)**
 
 
