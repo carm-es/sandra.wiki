@@ -11,7 +11,7 @@ Si un evento descargado (true) es modificado en SANDRA, se le actualizará el ca
 
 
 
-Los eventos disponibles se pueden [consultar en aquí](/comunes/eventos)
+Los eventos disponibles se pueden [consultar en aquí](eventos)
 
 ## Invocación del servicio
 
