@@ -1,7 +1,3 @@
-## VERSIONES DESPLEGADAS
-
-*  [Consulta versiones desplegadas en desarrollo, pruebas y producción](Versiones Desplegadas)   
----------
 
 ## DOCUMENTACIÓN DE LOS SERVICIOS DE SANDRA
 
