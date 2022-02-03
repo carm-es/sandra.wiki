@@ -2,14 +2,14 @@
 ## DOCUMENTACIÓN DE LOS SERVICIOS DE SANDRA
 
 ### Descripción general  
-*  [Visión General de esta guía](/General) 
+*  [Visión General de esta guía](General) 
 *  [FAQ](faq)
 
 ### Operaciones de bandeja de eventos  
 
 *Aplicaciones sectoriales*
-* [bandejaConsultaEventos](/operaciones/bandeja/bandejaConsultaEventos)   
-* [bandejaCambiaEstadoEvento](/operaciones/bandeja/bandejaCambiaEstadoEvento) 
+* [bandejaConsultaEventos](operaciones/bandeja/bandejaConsultaEventos)   
+* [bandejaCambiaEstadoEvento](operaciones/bandeja/bandejaCambiaEstadoEvento) 
  
 *Aplicaciones EA* 
 * [entregaDocumentosPresentados](operaciones/bandeja/entregaDocumentosPresentados)  
