@@ -70,13 +70,13 @@
 
 * [Tipos de Eventos](Eventos)   
 * [Credenciales y Validación](Credenciales-y-Validación)  
-* [Formatos y tamaños de documentos](Formatos y tamaños de documentos admitidos)
+* [Formatos y tamaños de documentos](Formatos-y-tamaños-de-documentos-admitidos)
 * [Errores](Errores)   
-* [Documentos con instancias múltiples](Documentos con instancias múltiples)
+* [Documentos con instancias múltiples](Documentos-con-instancias-múltiples)
 
 *Consulta de datos con Elastic*   
 
-* [Datos Comunes](Datos Comunes)
+* [Datos Comunes](Datos-Comunes)
 * [Dexel](Dexel)   
 * [Trazabilidad](Trazabilidad)   
    
